@@ -1,0 +1,21 @@
+@import url('https://fonts.cdnfonts.com/css/w95fa');   
+
+body{
+    font-family: 'W95FA', sans-serif;
+    color: white;
+    background-color: rgb(30, 30, 30);
+    padding: 10px;
+}
+
+a{
+    color: white;
+}
+
+span{
+    font-size: 18px;
+}
+
+img{
+    height: 400px;
+    width:  auto;
+}
