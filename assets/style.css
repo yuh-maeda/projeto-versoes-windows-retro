@@ -1,21 +1,134 @@
-@import url('https://fonts.cdnfonts.com/css/w95fa');   
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.cdnfonts.com/css/w95fa');
 
-body{
+* {
+    box-sizing: border-box;
+}
+
+body {
+    color: black;
+    background-color: #ffffff;
+    padding: 10px;
+    font-family: "Inter", sans-serif;
+}
+
+a {
+    color: black;
+}
+
+header {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding-bottom: 20px;
+    border-bottom: 5px solid black;
+}
+
+nav{
+    padding: 5px;
+    background-color: black;
+}
+
+header a {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: white;
+    padding: 0px 15px;
+}
+
+main h1 {
+    text-align: center;
+}
+
+#home {
+    max-width: 900px;
+    margin: 20px auto 60px auto;
+    background-color: #f0f1f1;
+    border: 1px solid #d0d0d0;
+    border-radius: 8px;
+    padding: 20px 30px;
+}
+
+#indices {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#indices h2 {
+    background-color: black;
+    color: white;
+    padding: 7px;
+    text-align: center;
+    width: 290px;
+}
+
+.indices {
+    background-color: #f0f1f1;
+    border: 1px solid #d0d0d0;
+    border-radius: 8px;
+    padding: 20px 60px;
+    line-height: 2;
+}
+
+.section_windows {
+    padding-top: 80px;
+    padding-bottom: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #778BF0;
+}
+
+.card {
+    width: 70%;
+    background-color: white;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 4px 4px 2px 1px rgba(0, 0, 0, 0.164);
+}
+
+.titulo {
     font-family: 'W95FA', sans-serif;
     color: white;
+    margin: 0;
+    padding: 5px;
     background-color: rgb(30, 30, 30);
-    padding: 10px;
 }
 
-a{
-    color: white;
+.conteudo {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
 }
 
-span{
+img {
+    padding: 12px;
+    border-radius: 5px;
+    background-color: #f0f1f1;
+    height: 400px;
+    width: auto;
+}
+
+span {
     font-size: 18px;
 }
 
-img{
-    height: 400px;
-    width:  auto;
+.card span {
+    width: 40%;
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: black;
+    background-color: #f0f1f1;
+    padding: 7px;
+    border-radius: 5px;
+}
+
+footer {
+    padding: 5px;
+    font-weight: 700;
+    text-align: center;
 }
